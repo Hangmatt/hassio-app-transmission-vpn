@@ -38,6 +38,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ### Changed
 
+- Disable IPv6 inside the add-on network namespace and require IPv4-capable OpenVPN profiles.
+- Bump the add-on version to 1.4.5 for the IPv4-only test build.
 - Read nested web UI and OpenVPN credentials from their declared options.
 - Use `local-port` consistently for Transmission's local peer port, including VPN reconnects.
 - Map the web UI host port by default and add the missing UDP peer-port mapping.
