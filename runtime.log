@@ -1,0 +1,410 @@
+/package/admin/s6-overlay/libexec/preinit: info: container permissions: uid=0 (root), euid=0, gid=0 (root), egid=0
+/package/admin/s6-overlay/libexec/preinit: info: /run permissions: uid=0 (root), gid=0 (root), perms=oxorgxgruxuwur
+s6-rc-compile: warning: source /etc/s6-overlay/s6-rc.d is empty
+s6-rc: info: service s6rc-oneshot-runner: starting
+s6-rc: info: service base-addon-banner: starting
+s6-rc: info: service s6rc-oneshot-runner successfully started
+-----------------------------------------------------------
+ App: Transmission
+ The torrent client for Hass.io with OpenVPN support
+-----------------------------------------------------------
+ App version: 1.4.4a
+ You are running the latest version of this app.
+ System: Home Assistant OS 18.5  (aarch64 / raspberrypi4-64)
+ Home Assistant Core: 2026.12.0
+ Home Assistant Supervisor: 2026.12.0
+-----------------------------------------------------------
+ Please, share the above information when looking for help
+ or support in, e.g., GitHub, forums or the Discord chat.
+-----------------------------------------------------------
+s6-rc: info: service fix-attrs: starting
+s6-rc: info: service base-addon-log-level: starting
+s6-rc: info: service base-addon-banner successfully started
+s6-rc: info: service fix-attrs successfully started
+Log level is set to INFO
+s6-rc: info: service legacy-cont-init: starting
+s6-rc: info: service base-addon-log-level successfully started
+cont-init: info: running /etc/cont-init.d/10-requirements.sh
+cont-init: info: /etc/cont-init.d/10-requirements.sh exited 0
+cont-init: info: running /etc/cont-init.d/20-transmission-configuration.sh
+cont-init: info: /etc/cont-init.d/20-transmission-configuration.sh exited 0
+cont-init: info: running /etc/cont-init.d/21-openvpn-configuration.sh
+cont-init: info: /etc/cont-init.d/21-openvpn-configuration.sh exited 0
+cont-init: info: running /etc/cont-init.d/30-nginx.sh
+cont-init: info: /etc/cont-init.d/30-nginx.sh exited 0
+cont-init: info: running /etc/cont-init.d/40-scripts.sh
+cont-init: info: /etc/cont-init.d/40-scripts.sh exited 0
+s6-rc: info: service legacy-services: starting
+s6-rc: info: service legacy-cont-init successfully started
+services-up: info: copying legacy longrun nginx (no readiness notification)
+services-up: info: copying legacy longrun transmission (no readiness notification)
+s6-rc: info: service legacy-services successfully started
+INFO: Starting Transmission...
+INFO: Starting NGinx...
+[2026-12-04T17:39:54.800+0100] inf ip-cache.cc:385 Cached IPv4 source address 172.30.33.10 (ip-cache.cc:385)
+[2026-12-04T17:39:54.801+0100] inf ip-cache.cc:385 Cached IPv6 source address fd0c:ac1e:2100::11 (ip-cache.cc:385)
+[2026-12-04T17:39:54.801+0100] inf session.cc:424 Listening to incoming peer connections on 0.0.0.0:51413 (session.cc:424)
+[2026-12-04T17:39:54.801+0100] inf session.cc:424 Listening to incoming peer connections on [fd0c:ac1e:2100::11]:51413 (session.cc:424)
+[2026-12-04T17:39:54.801+0100] inf tr-udp.cc:207 Bound UDP IPv4 address 0.0.0.0:51413 (tr-udp.cc:207)
+[2026-12-04T17:39:54.801+0100] inf tr-udp.cc:254 Bound UDP IPv6 address [fd0c:ac1e:2100::11]:51413 (tr-udp.cc:254)
+[2026-12-04T17:39:54.810+0100] inf rpc-server.cc:890 Added '127.0.0.1' to host whitelist (rpc-server.cc:890)
+[2026-12-04T17:39:54.810+0100] inf rpc-server.cc:890 Added '::1' to host whitelist (rpc-server.cc:890)
+[2026-12-04T17:39:54.810+0100] inf rpc-server.cc:1025 Serving RPC and Web requests on 0.0.0.0:9091/transmission/ (rpc-server.cc:1025)
+[2026-12-04T17:39:54.811+0100] inf rpc-server.cc:837 Listening for RPC and Web requests on '0.0.0.0:9091' (rpc-server.cc:837)
+[2026-12-04T17:39:54.811+0100] inf rpc-server.cc:1035 Password required (rpc-server.cc:1035)
+[2026-12-04T17:39:54.811+0100] inf rpc-server.cc:1042 Serving RPC and Web requests from '/usr/share/transmission/public_html' (rpc-server.cc:1042)
+[2026-12-04T17:39:54.811+0100] inf daemon.cc:865 Loading settings from '/data/transmission' (daemon.cc:865)
+[2026-12-04T17:39:54.813+0100] inf daemon.cc:908 Requiring authentication (daemon.cc:908)
+[2026-12-04T17:39:55.165+0100] inf blocklist.cc:416 Blocklist 'blocklist.bin' has 459407 entries (blocklist.cc:416)
+[2026-12-04T17:39:55.743+0100] inf session.cc:1587 Loaded 23 torrents (session.cc:1587)
+[2026-12-04T17:39:55.744+0100] inf ip-cache.cc:220 Cached IPv4 global address 86.86.167.107 (ip-cache.cc:220)
+[2026-12-04T17:39:55.744+0100] inf ip-cache.cc:220 Cached IPv6 global address 2a02:a459:1ac2:1:2fa8:c0c1:abb2:b024 (ip-cache.cc:220)
+[2026-12-04T17:39:55.767+0100] WRN tracker.tiny-vps.com:6969 Couldn't look up 'tracker.tiny-vps.com:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.768+0100] WRN tracker.opentrackr.org:1337 Couldn't look up 'tracker.opentrackr.org:1337' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.770+0100] WRN bt1.archive.org:6969 Couldn't look up 'bt1.archive.org:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.770+0100] WRN tracker.tiny-vps.com:6969 Couldn't look up 'tracker.tiny-vps.com:6969' in IPv4: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.777+0100] WRN tracker.swateam.org.uk:2710 Couldn't look up 'tracker.swateam.org.uk:2710' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.778+0100] WRN tracker.dler.org:6969 Couldn't look up 'tracker.dler.org:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.798+0100] WRN retracker01-msk-virt.corbina.net:80 Couldn't look up 'retracker01-msk-virt.corbina.net:80' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.859+0100] WRN tracker.pirateparty.gr:6969 Couldn't look up 'tracker.pirateparty.gr:6969' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.865+0100] WRN tracker.open-internet.nl:6969 Couldn't look up 'tracker.open-internet.nl:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.865+0100] WRN tracker.pirateparty.gr:6969 Couldn't look up 'tracker.pirateparty.gr:6969' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.865+0100] WRN tracker.leechers-paradise.org:6969 Couldn't look up 'tracker.leechers-paradise.org:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.865+0100] WRN tracker.birkenwald.de:6969 Couldn't look up 'tracker.birkenwald.de:6969' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.866+0100] WRN retracker.hotplug.ru:2710 Couldn't look up 'retracker.hotplug.ru:2710' in IPv4: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.866+0100] WRN tracker.birkenwald.de:6969 Couldn't look up 'tracker.birkenwald.de:6969' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.868+0100] WRN bigfoot1942.sektori.org:6969 Couldn't look up 'bigfoot1942.sektori.org:6969' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.869+0100] WRN denis.stalker.upeer.me:6969 Couldn't look up 'denis.stalker.upeer.me:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.869+0100] WRN retracker.maxnet.ua:80 Couldn't look up 'retracker.maxnet.ua:80' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.870+0100] WRN bigfoot1942.sektori.org:6969 Couldn't look up 'bigfoot1942.sektori.org:6969' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.870+0100] WRN retracker.akado-ural.ru:80 Couldn't look up 'retracker.akado-ural.ru:80' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:39:55.870+0100] WRN retracker.maxnet.ua:80 Couldn't look up 'retracker.maxnet.ua:80' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:39:56.024+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at tracker.parrotsec.org:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://tracker.parrotsec.org:443) (announcer.cc:915)
+[2026-12-04T17:39:56.029+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at tracker.fastdownload.xyz:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://tracker.fastdownload.xyz:443) (announcer.cc:915)
+[2026-12-04T17:39:56.042+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at t.quic.ws:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://t.quic.ws:443) (announcer.cc:915)
+[2026-12-04T17:39:56.074+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at opentracker.xyz:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://opentracker.xyz:443) (announcer.cc:915)
+[2026-12-04T17:39:56.277+0100] WRN bt.dy20188.com:80 Couldn't look up 'bt.dy20188.com:80' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:39:56.277+0100] WRN bt.dy20188.com:80 Couldn't look up 'bt.dy20188.com:80' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:39:56.772+0100] WRN 9.rarbg.me:2780 Couldn't look up '9.rarbg.me:2780' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:39:56.773+0100] WRN 9.rarbg.me:2780 Couldn't look up '9.rarbg.me:2780' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:39:56.774+0100] WRN opentracker.i2p.rocks:6969 Couldn't look up 'opentracker.i2p.rocks:6969' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:39:56.775+0100] WRN 47.ip-51-68-199.eu:6969 Couldn't look up '47.ip-51-68-199.eu:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:39:56.776+0100] WRN opentracker.i2p.rocks:6969 Couldn't look up 'opentracker.i2p.rocks:6969' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:39:56.778+0100] WRN 9.rarbg.to:2710 Couldn't look up '9.rarbg.to:2710' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:39:56.796+0100] WRN tracker.coppersurfer.tk:6969 Couldn't look up 'tracker.coppersurfer.tk:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:39:57.279+0100] WRN tracker.internetwarriors.net:1337 Couldn't look up 'tracker.internetwarriors.net:1337' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:39:57.279+0100] WRN tracker.internetwarriors.net:1337 Too many messages like this! I won't log this message anymore this session. (announcer-udp.cc:891)
+[2026-12-04T17:39:57.302+0100] WRN top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv at tracker.fastdownload.xyz:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://tracker.fastdownload.xyz:443) (announcer.cc:915)
+[2026-12-04T17:39:57.302+0100] WRN top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv at tracker.parrotsec.org:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://tracker.parrotsec.org:443) (announcer.cc:915)
+[2026-12-04T17:39:57.372+0100] WRN top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv at t.quic.ws:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://t.quic.ws:443) (announcer.cc:915)
+[2026-12-04T17:39:57.406+0100] WRN top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv at opentracker.xyz:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://opentracker.xyz:443) (announcer.cc:915)
+[2026-12-04T17:39:57.601+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at retracker.joxnet.ru:80 Announce error: Tracker HTTP response 500 (Internal Server Error) (Retrying in 20 seconds) (http://retracker.joxnet.ru:80) (announcer.cc:915)
+[2026-12-04T17:39:57.925+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at tracker.fastdownload.xyz:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://tracker.fastdownload.xyz:443) (announcer.cc:915)
+[2026-12-04T17:39:57.925+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at tracker.parrotsec.org:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://tracker.parrotsec.org:443) (announcer.cc:915)
+[2026-12-04T17:39:57.940+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at t.quic.ws:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://t.quic.ws:443) (announcer.cc:915)
+[2026-12-04T17:39:57.974+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at opentracker.xyz:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://opentracker.xyz:443) (announcer.cc:915)
+[2026-12-04T17:39:58.425+0100] WRN Georgie.and.Mandys.First.Marriage.S01E04.1080p.WEB.H264-SuccessfulCrab[TGx] at tracker.fastdownload.xyz:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://tracker.fastdownload.xyz:443) (announcer.cc:915)
+[2026-12-04T17:39:58.425+0100] WRN Georgie.and.Mandys.First.Marriage.S01E04.1080p.WEB.H264-SuccessfulCrab[TGx] at tracker.parrotsec.org:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://tracker.parrotsec.org:443) (announcer.cc:915)
+[2026-12-04T17:39:58.490+0100] WRN Georgie.and.Mandys.First.Marriage.S01E04.1080p.WEB.H264-SuccessfulCrab[TGx] at opentracker.xyz:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://opentracker.xyz:443) (announcer.cc:915)
+[2026-12-04T17:39:58.516+0100] WRN top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv at retracker.joxnet.ru:80 Announce error: Tracker HTTP response 500 (Internal Server Error) (Retrying in 20 seconds) (http://retracker.joxnet.ru:80) (announcer.cc:915)
+[2026-12-04T17:39:58.811+0100] WRN Georgie.and.Mandys.First.Marriage.S01E04.1080p.WEB.H264-SuccessfulCrab[TGx] at t.quic.ws:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://t.quic.ws:443) (announcer.cc:915)
+[2026-12-04T17:40:00.111+0100] WRN Georgie.and.Mandys.First.Marriage.S01E04.1080p.WEB.H264-SuccessfulCrab[TGx] at retracker.joxnet.ru:80 Announce error: Tracker HTTP response 500 (Internal Server Error) (Retrying in 20 seconds) (http://retracker.joxnet.ru:80) (announcer.cc:915)
+[2026-12-04T17:40:00.715+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at retracker.joxnet.ru:80 Announce error: Tracker HTTP response 500 (Internal Server Error) (Retrying in 20 seconds) (http://retracker.joxnet.ru:80) (announcer.cc:915)
+[2026-12-04T17:40:15.449+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at tracker.fastdownload.xyz:443 Announce error: Could not connect to tracker (Retrying in 924 seconds) (https://tracker.fastdownload.xyz:443) (announcer.cc:915)
+[2026-12-04T17:40:15.450+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at tracker.parrotsec.org:443 Announce error: Could not connect to tracker (Retrying in 929 seconds) (https://tracker.parrotsec.org:443) (announcer.cc:915)
+[2026-12-04T17:40:15.515+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at opentracker.xyz:443 Announce error: Could not connect to tracker (Retrying in 906 seconds) (https://opentracker.xyz:443) (announcer.cc:915)
+[2026-12-04T17:40:15.765+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at t.quic.ws:443 Announce error: Could not connect to tracker (Retrying in 908 seconds) (https://t.quic.ws:443) (announcer.cc:915)
+[2026-12-04T17:40:17.975+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at tracker.fastdownload.xyz:443 Announce error: Could not connect to tracker (Retrying in 910 seconds) (https://tracker.fastdownload.xyz:443) (announcer.cc:915)
+[2026-12-04T17:40:17.975+0100] WRN top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv at tracker.fastdownload.xyz:443 Announce error: Could not connect to tracker (Retrying in 951 seconds) (https://tracker.fastdownload.xyz:443) (announcer.cc:915)
+[2026-12-04T17:40:17.977+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at tracker.parrotsec.org:443 Announce error: Could not connect to tracker (Retrying in 923 seconds) (https://tracker.parrotsec.org:443) (announcer.cc:915)
+[2026-12-04T17:40:17.977+0100] WRN top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv at tracker.parrotsec.org:443 Announce error: Could not connect to tracker (Retrying in 931 seconds) (https://tracker.parrotsec.org:443) (announcer.cc:915)
+[2026-12-04T17:40:18.000+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at t.quic.ws:443 Announce error: Could not connect to tracker (Retrying in 932 seconds) (https://t.quic.ws:443) (announcer.cc:915)
+[2026-12-04T17:40:18.005+0100] WRN top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv at t.quic.ws:443 Announce error: Could not connect to tracker (Retrying in 948 seconds) (https://t.quic.ws:443) (announcer.cc:915)
+[2026-12-04T17:40:18.005+0100] WRN top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv at t.quic.ws:443 Too many messages like this! I won't log this message anymore this session. (announcer.cc:915)
+s6-rc: info: service legacy-services: stopping
+if: fatal: unable to spawn s6-test: No such file or directory
+s6-svwait: fatal: timed out
+s6-rc: info: service legacy-cont-init: stopping
+s6-rc: info: service legacy-services successfully stopped
+s6-rc: info: service fix-attrs: stopping
+s6-rc: info: service base-addon-log-level: stopping
+s6-rc: info: service legacy-cont-init successfully stopped
+s6-rc: info: service base-addon-log-level successfully stopped
+s6-rc: info: service base-addon-banner: stopping
+s6-rc: info: service fix-attrs successfully stopped
+s6-rc: info: service s6rc-oneshot-runner is marked as essential, not stopping it
+s6-rc: info: service base-addon-banner successfully stopped
+/package/admin/s6-overlay/libexec/preinit: info: container permissions: uid=0 (root), euid=0, gid=0 (root), egid=0
+/package/admin/s6-overlay/libexec/preinit: info: /run permissions: uid=0 (root), gid=0 (root), perms=oxorgxgruxuwur
+s6-rc-compile: warning: source /etc/s6-overlay/s6-rc.d is empty
+s6-rc: info: service s6rc-oneshot-runner: starting
+s6-rc: info: service base-addon-banner: starting
+s6-rc: info: service s6rc-oneshot-runner successfully started
+-----------------------------------------------------------
+ App: Transmission
+ The torrent client for Hass.io with OpenVPN support
+-----------------------------------------------------------
+ App version: 1.4.4a
+ You are running the latest version of this app.
+ System: Home Assistant OS 18.5  (aarch64 / raspberrypi4-64)
+ Home Assistant Core: 2026.12.0
+ Home Assistant Supervisor: 2026.12.0
+-----------------------------------------------------------
+ Please, share the above information when looking for help
+ or support in, e.g., GitHub, forums or the Discord chat.
+-----------------------------------------------------------
+s6-rc: info: service fix-attrs: starting
+s6-rc: info: service base-addon-log-level: starting
+s6-rc: info: service base-addon-banner successfully started
+s6-rc: info: service fix-attrs successfully started
+Log level is set to ERROR
+s6-rc: info: service legacy-cont-init: starting
+s6-rc: info: service base-addon-log-level successfully started
+cont-init: info: running /etc/cont-init.d/10-requirements.sh
+cont-init: info: /etc/cont-init.d/10-requirements.sh exited 0
+cont-init: info: running /etc/cont-init.d/20-transmission-configuration.sh
+cont-init: info: /etc/cont-init.d/20-transmission-configuration.sh exited 0
+cont-init: info: running /etc/cont-init.d/21-openvpn-configuration.sh
+cont-init: info: /etc/cont-init.d/21-openvpn-configuration.sh exited 0
+cont-init: info: running /etc/cont-init.d/30-nginx.sh
+cont-init: info: /etc/cont-init.d/30-nginx.sh exited 0
+cont-init: info: running /etc/cont-init.d/40-scripts.sh
+cont-init: info: /etc/cont-init.d/40-scripts.sh exited 0
+s6-rc: info: service legacy-services: starting
+s6-rc: info: service legacy-cont-init successfully started
+services-up: info: copying legacy longrun nginx (no readiness notification)
+services-up: info: copying legacy longrun transmission (no readiness notification)
+s6-rc: info: service legacy-services successfully started
+[2026-12-04T17:43:16.303+0100] inf ip-cache.cc:385 Cached IPv4 source address 172.30.33.10 (ip-cache.cc:385)
+[2026-12-04T17:43:16.303+0100] inf ip-cache.cc:385 Cached IPv6 source address fd0c:ac1e:2100::11 (ip-cache.cc:385)
+[2026-12-04T17:43:16.304+0100] inf session.cc:424 Listening to incoming peer connections on 0.0.0.0:51413 (session.cc:424)
+[2026-12-04T17:43:16.304+0100] inf session.cc:424 Listening to incoming peer connections on [fd0c:ac1e:2100::11]:51413 (session.cc:424)
+[2026-12-04T17:43:16.304+0100] inf tr-udp.cc:207 Bound UDP IPv4 address 0.0.0.0:51413 (tr-udp.cc:207)
+[2026-12-04T17:43:16.304+0100] inf tr-udp.cc:254 Bound UDP IPv6 address [fd0c:ac1e:2100::11]:51413 (tr-udp.cc:254)
+[2026-12-04T17:43:16.312+0100] inf rpc-server.cc:890 Added '127.0.0.1' to host whitelist (rpc-server.cc:890)
+[2026-12-04T17:43:16.312+0100] inf rpc-server.cc:890 Added '::1' to host whitelist (rpc-server.cc:890)
+[2026-12-04T17:43:16.312+0100] inf rpc-server.cc:1025 Serving RPC and Web requests on 0.0.0.0:9091/transmission/ (rpc-server.cc:1025)
+[2026-12-04T17:43:16.312+0100] inf rpc-server.cc:837 Listening for RPC and Web requests on '0.0.0.0:9091' (rpc-server.cc:837)
+[2026-12-04T17:43:16.312+0100] inf rpc-server.cc:1035 Password required (rpc-server.cc:1035)
+[2026-12-04T17:43:16.312+0100] inf rpc-server.cc:1042 Serving RPC and Web requests from '/usr/share/transmission/public_html' (rpc-server.cc:1042)
+[2026-12-04T17:43:16.312+0100] inf daemon.cc:865 Loading settings from '/data/transmission' (daemon.cc:865)
+[2026-12-04T17:43:16.315+0100] inf daemon.cc:908 Requiring authentication (daemon.cc:908)
+[2026-12-04T17:43:16.650+0100] inf blocklist.cc:416 Blocklist 'blocklist.bin' has 459407 entries (blocklist.cc:416)
+[2026-12-04T17:43:17.246+0100] inf session.cc:1587 Loaded 23 torrents (session.cc:1587)
+[2026-12-04T17:43:17.247+0100] inf ip-cache.cc:220 Cached IPv4 global address 86.86.167.107 (ip-cache.cc:220)
+[2026-12-04T17:43:17.247+0100] inf ip-cache.cc:220 Cached IPv6 global address 2a02:a459:1ac2:1:2fa8:c0c1:abb2:b024 (ip-cache.cc:220)
+[2026-12-04T17:43:17.275+0100] WRN bt1.archive.org:6969 Couldn't look up 'bt1.archive.org:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:17.279+0100] WRN tracker.opentrackr.org:1337 Couldn't look up 'tracker.opentrackr.org:1337' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:17.282+0100] WRN tracker.tiny-vps.com:6969 Couldn't look up 'tracker.tiny-vps.com:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:17.290+0100] WRN tracker.tiny-vps.com:6969 Couldn't look up 'tracker.tiny-vps.com:6969' in IPv4: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:17.307+0100] WRN tracker.dler.org:6969 Couldn't look up 'tracker.dler.org:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:17.331+0100] WRN tracker.pirateparty.gr:6969 Couldn't look up 'tracker.pirateparty.gr:6969' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:43:17.345+0100] WRN bigfoot1942.sektori.org:6969 Couldn't look up 'bigfoot1942.sektori.org:6969' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:43:17.348+0100] WRN retracker.hotplug.ru:2710 Couldn't look up 'retracker.hotplug.ru:2710' in IPv4: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:17.349+0100] WRN tracker.swateam.org.uk:2710 Couldn't look up 'tracker.swateam.org.uk:2710' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:17.350+0100] WRN retracker.akado-ural.ru:80 Couldn't look up 'retracker.akado-ural.ru:80' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:17.350+0100] WRN retracker01-msk-virt.corbina.net:80 Couldn't look up 'retracker01-msk-virt.corbina.net:80' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:17.353+0100] WRN bigfoot1942.sektori.org:6969 Couldn't look up 'bigfoot1942.sektori.org:6969' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:43:17.477+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at tracker.fastdownload.xyz:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://tracker.fastdownload.xyz:443) (announcer.cc:915)
+[2026-12-04T17:43:17.784+0100] WRN bt.dy20188.com:80 Couldn't look up 'bt.dy20188.com:80' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:43:17.785+0100] WRN bt.dy20188.com:80 Couldn't look up 'bt.dy20188.com:80' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:43:18.276+0100] WRN 9.rarbg.to:2710 Couldn't look up '9.rarbg.to:2710' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:18.285+0100] WRN 47.ip-51-68-199.eu:6969 Couldn't look up '47.ip-51-68-199.eu:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:18.285+0100] WRN 9.rarbg.me:2780 Couldn't look up '9.rarbg.me:2780' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:43:18.287+0100] WRN tracker.internetwarriors.net:1337 Couldn't look up 'tracker.internetwarriors.net:1337' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:18.291+0100] WRN opentracker.i2p.rocks:6969 Couldn't look up 'opentracker.i2p.rocks:6969' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:43:18.299+0100] WRN opentracker.i2p.rocks:6969 Couldn't look up 'opentracker.i2p.rocks:6969' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:43:18.312+0100] WRN 9.rarbg.me:2780 Couldn't look up '9.rarbg.me:2780' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:43:18.455+0100] WRN tracker.coppersurfer.tk:6969 Couldn't look up 'tracker.coppersurfer.tk:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:18.853+0100] WRN top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv at tracker.fastdownload.xyz:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://tracker.fastdownload.xyz:443) (announcer.cc:915)
+[2026-12-04T17:43:19.000+0100] WRN top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv at opentracker.xyz:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://opentracker.xyz:443) (announcer.cc:915)
+[2026-12-04T17:43:19.006+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at opentracker.xyz:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://opentracker.xyz:443) (announcer.cc:915)
+[2026-12-04T17:43:19.152+0100] WRN top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv at t.quic.ws:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://t.quic.ws:443) (announcer.cc:915)
+[2026-12-04T17:43:19.162+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at t.quic.ws:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://t.quic.ws:443) (announcer.cc:915)
+[2026-12-04T17:43:19.433+0100] WRN tracker.leechers-paradise.org:6969 Couldn't look up 'tracker.leechers-paradise.org:6969' in IPv4: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:19.436+0100] WRN denis.stalker.upeer.me:6969 Couldn't look up 'denis.stalker.upeer.me:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:19.436+0100] WRN tracker.open-internet.nl:6969 Couldn't look up 'tracker.open-internet.nl:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:19.456+0100] WRN tracker.leechers-paradise.org:6969 Couldn't look up 'tracker.leechers-paradise.org:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:19.517+0100] WRN retracker.maxnet.ua:80 Couldn't look up 'retracker.maxnet.ua:80' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:43:19.551+0100] WRN tracker.birkenwald.de:6969 Couldn't look up 'tracker.birkenwald.de:6969' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:43:19.567+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at tracker.fastdownload.xyz:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://tracker.fastdownload.xyz:443) (announcer.cc:915)
+[2026-12-04T17:43:19.589+0100] WRN retracker.maxnet.ua:80 Couldn't look up 'retracker.maxnet.ua:80' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:43:19.703+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at t.quic.ws:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://t.quic.ws:443) (announcer.cc:915)
+[2026-12-04T17:43:19.733+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at opentracker.xyz:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://opentracker.xyz:443) (announcer.cc:915)
+[2026-12-04T17:43:20.013+0100] WRN Georgie.and.Mandys.First.Marriage.S01E04.1080p.WEB.H264-SuccessfulCrab[TGx] at tracker.fastdownload.xyz:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://tracker.fastdownload.xyz:443) (announcer.cc:915)
+[2026-12-04T17:43:20.013+0100] WRN Georgie.and.Mandys.First.Marriage.S01E04.1080p.WEB.H264-SuccessfulCrab[TGx] at tracker.parrotsec.org:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://tracker.parrotsec.org:443) (announcer.cc:915)
+[2026-12-04T17:43:20.015+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at tracker.parrotsec.org:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://tracker.parrotsec.org:443) (announcer.cc:915)
+[2026-12-04T17:43:20.015+0100] WRN top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv at tracker.parrotsec.org:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://tracker.parrotsec.org:443) (announcer.cc:915)
+[2026-12-04T17:43:20.015+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at tracker.parrotsec.org:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://tracker.parrotsec.org:443) (announcer.cc:915)
+[2026-12-04T17:43:20.059+0100] WRN Georgie.and.Mandys.First.Marriage.S01E04.1080p.WEB.H264-SuccessfulCrab[TGx] at opentracker.xyz:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://opentracker.xyz:443) (announcer.cc:915)
+[2026-12-04T17:43:20.201+0100] WRN Georgie.and.Mandys.First.Marriage.S01E04.1080p.WEB.H264-SuccessfulCrab[TGx] at retracker.joxnet.ru:80 Announce error: Tracker HTTP response 500 (Internal Server Error) (Retrying in 20 seconds) (http://retracker.joxnet.ru:80) (announcer.cc:915)
+[2026-12-04T17:43:20.397+0100] WRN Georgie.and.Mandys.First.Marriage.S01E04.1080p.WEB.H264-SuccessfulCrab[TGx] at t.quic.ws:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://t.quic.ws:443) (announcer.cc:915)
+[2026-12-04T17:43:20.783+0100] WRN vito-tracker.duckdns.org:6969 Couldn't look up 'vito-tracker.duckdns.org:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:43:20.783+0100] WRN vito-tracker.duckdns.org:6969 Too many messages like this! I won't log this message anymore this session. (announcer-udp.cc:891)
+[2026-12-04T17:43:20.808+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at retracker.joxnet.ru:80 Announce error: Tracker HTTP response 500 (Internal Server Error) (Retrying in 20 seconds) (http://retracker.joxnet.ru:80) (announcer.cc:915)
+[2026-12-04T17:43:37.508+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at tracker.fastdownload.xyz:443 Announce error: Could not connect to tracker (Retrying in 954 seconds) (https://tracker.fastdownload.xyz:443) (announcer.cc:915)
+[2026-12-04T17:43:37.508+0100] WRN top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv at tracker.fastdownload.xyz:443 Announce error: Could not connect to tracker (Retrying in 948 seconds) (https://tracker.fastdownload.xyz:443) (announcer.cc:915)
+[2026-12-04T17:43:37.569+0100] WRN top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv at opentracker.xyz:443 Announce error: Could not connect to tracker (Retrying in 912 seconds) (https://opentracker.xyz:443) (announcer.cc:915)
+[2026-12-04T17:43:37.575+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at opentracker.xyz:443 Announce error: Could not connect to tracker (Retrying in 954 seconds) (https://opentracker.xyz:443) (announcer.cc:915)
+[2026-12-04T17:43:39.423+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at tracker.fastdownload.xyz:443 Announce error: Could not connect to tracker (Retrying in 909 seconds) (https://tracker.fastdownload.xyz:443) (announcer.cc:915)
+[2026-12-04T17:43:39.453+0100] WRN top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv at t.quic.ws:443 Announce error: Could not connect to tracker (Retrying in 955 seconds) (https://t.quic.ws:443) (announcer.cc:915)
+[2026-12-04T17:43:39.483+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at opentracker.xyz:443 Announce error: Could not connect to tracker (Retrying in 940 seconds) (https://opentracker.xyz:443) (announcer.cc:915)
+[2026-12-04T17:43:39.746+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at t.quic.ws:443 Announce error: Could not connect to tracker (Retrying in 918 seconds) (https://t.quic.ws:443) (announcer.cc:915)
+[2026-12-04T17:43:39.746+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at t.quic.ws:443 Announce error: Could not connect to tracker (Retrying in 910 seconds) (https://t.quic.ws:443) (announcer.cc:915)
+[2026-12-04T17:43:40.827+0100] WRN Georgie.and.Mandys.First.Marriage.S01E04.1080p.WEB.H264-SuccessfulCrab[TGx] at tracker.fastdownload.xyz:443 Announce error: Could not connect to tracker (Retrying in 918 seconds) (https://tracker.fastdownload.xyz:443) (announcer.cc:915)
+[2026-12-04T17:43:40.828+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at tracker.parrotsec.org:443 Announce error: Could not connect to tracker (Retrying in 911 seconds) (https://tracker.parrotsec.org:443) (announcer.cc:915)
+[2026-12-04T17:43:40.828+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at tracker.parrotsec.org:443 Announce error: Could not connect to tracker (Retrying in 913 seconds) (https://tracker.parrotsec.org:443) (announcer.cc:915)
+[2026-12-04T17:43:40.828+0100] WRN Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] at tracker.parrotsec.org:443 Too many messages like this! I won't log this message anymore this session. (announcer.cc:915)
+[2026-12-04T17:44:00.276+0100] inf Sybil - PART 1 - The Supermodel SERIES - MegaPACK by SoreForDays Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.351+0100] inf T66Y.COM@FapHouse.25.01.04.Diana.Rider.Stepsister.Lost.Her.Pussy.in.a.Card.Game.mp4 Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.352+0100] inf www.UIndex.org    -    Georgie.and.Mandys.First.Marriage.S01E12.720p.WEB.H264-SYLiX Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.353+0100] inf T66Y.COM@FapHouse.23.10.09.Diana.Rider.I.Cheated.on.My.Wife.with.My.Neighbors.Stepdaughter.mp4 Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.353+0100] inf 36df81d39985ecf8f17a7f2abf01e7047679a42b Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.356+0100] inf www.UIndex.org    -    Georgie.and.Mandys.First.Marriage.S01E11.720p.WEB.H264-SYLiX Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.357+0100] inf Georgie.and.Mandys.First.Marriage.S01E03.1080p.WEB.h264-ETHEL[TGx] Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.358+0100] inf top.guns.inside.the.raf.s01e05.1080p.web.h264-cbfm[eztv.re].mkv Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.360+0100] inf www.UIndex.org    -    Georgie.and.Mandys.First.Marriage.S01E18.720p.WEB.H264-SYLiX Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.361+0100] inf Nancy Ace - MegaPACK by SoreForDays Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.363+0100] inf www.UIndex.org    -    Georgie.and.Mandys.First.Marriage.S01E13.720p.WEB.H264-SYLiX Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.364+0100] inf Sybil - PART 2 - The Supermodel SERIES - MegaPACK by SoreForDays Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.377+0100] inf top.guns.inside.the.raf.s01e02.1080p.web.h264-failed[eztv.re].mkv Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.381+0100] inf Sybil - PART 3 - The Supermodel SERIES - MegaPACK by SoreForDays Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.384+0100] inf Georgie.and.Mandys.First.Marriage.S01E04.1080p.WEB.H264-SuccessfulCrab[TGx] Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.385+0100] inf top.guns-inside.the.raf.s01e03.1080p.hdtv.h264-deadpool[eztv.re].mkv Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.386+0100] inf Top.Guns-Inside.The.RAF.S01E03.XviD-AFG[eztv.re].avi Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.388+0100] inf www.UIndex.org    -    Georgie.and.Mandys.First.Marriage.S01E17.720p.WEB.H264-SYLiX Pausing torrent (torrent.cc:710)
+[2026-12-04T17:44:00.388+0100] inf Top.Guns-Inside.The.RAF.S01E04.1080p.HDTV.H264-DARKFLiX[TGx] Pausing torrent (torrent.cc:710)
+s6-rc: info: service legacy-services: stopping
+if: fatal: unable to spawn s6-test: No such file or directory
+s6-svwait: fatal: timed out
+s6-rc: info: service legacy-cont-init: stopping
+s6-rc: info: service legacy-services successfully stopped
+s6-rc: info: service fix-attrs: stopping
+s6-rc: info: service base-addon-log-level: stopping
+s6-rc: info: service legacy-cont-init successfully stopped
+s6-rc: info: service fix-attrs successfully stopped
+s6-rc: info: service base-addon-banner: stopping
+s6-rc: info: service base-addon-log-level successfully stopped
+s6-rc: info: service s6rc-oneshot-runner is marked as essential, not stopping it
+s6-rc: info: service base-addon-banner successfully stopped
+/package/admin/s6-overlay/libexec/preinit: info: container permissions: uid=0 (root), euid=0, gid=0 (root), egid=0
+/package/admin/s6-overlay/libexec/preinit: info: /run permissions: uid=0 (root), gid=0 (root), perms=oxorgxgruxuwur
+s6-rc-compile: warning: source /etc/s6-overlay/s6-rc.d is empty
+s6-rc: info: service s6rc-oneshot-runner: starting
+s6-rc: info: service base-addon-banner: starting
+s6-rc: info: service s6rc-oneshot-runner successfully started
+-----------------------------------------------------------
+ App: Transmission
+ The torrent client for Hass.io with OpenVPN support
+-----------------------------------------------------------
+ App version: 1.4.4a
+ You are running the latest version of this app.
+ System: Home Assistant OS 18.5  (aarch64 / raspberrypi4-64)
+ Home Assistant Core: 2026.12.0
+ Home Assistant Supervisor: 2026.12.0
+-----------------------------------------------------------
+ Please, share the above information when looking for help
+ or support in, e.g., GitHub, forums or the Discord chat.
+-----------------------------------------------------------
+s6-rc: info: service fix-attrs: starting
+s6-rc: info: service base-addon-log-level: starting
+s6-rc: info: service base-addon-banner successfully started
+s6-rc: info: service fix-attrs successfully started
+Log level is set to ERROR
+s6-rc: info: service legacy-cont-init: starting
+s6-rc: info: service base-addon-log-level successfully started
+cont-init: info: running /etc/cont-init.d/10-requirements.sh
+cont-init: info: /etc/cont-init.d/10-requirements.sh exited 0
+cont-init: info: running /etc/cont-init.d/20-transmission-configuration.sh
+cont-init: info: /etc/cont-init.d/20-transmission-configuration.sh exited 0
+cont-init: info: running /etc/cont-init.d/21-openvpn-configuration.sh
+cont-init: info: /etc/cont-init.d/21-openvpn-configuration.sh exited 0
+cont-init: info: running /etc/cont-init.d/30-nginx.sh
+cont-init: info: /etc/cont-init.d/30-nginx.sh exited 0
+cont-init: info: running /etc/cont-init.d/40-scripts.sh
+cont-init: info: /etc/cont-init.d/40-scripts.sh exited 0
+s6-rc: info: service legacy-services: starting
+s6-rc: info: service legacy-cont-init successfully started
+services-up: info: copying legacy longrun nginx (no readiness notification)
+services-up: info: copying legacy longrun transmission (no readiness notification)
+s6-rc: info: service legacy-services successfully started
+[2026-12-04T17:54:28.871+0100] inf ip-cache.cc:385 Cached IPv4 source address 172.30.33.10 (ip-cache.cc:385)
+[2026-12-04T17:54:28.872+0100] inf ip-cache.cc:385 Cached IPv6 source address fd0c:ac1e:2100::11 (ip-cache.cc:385)
+[2026-12-04T17:54:28.872+0100] inf session.cc:424 Listening to incoming peer connections on 0.0.0.0:51413 (session.cc:424)
+[2026-12-04T17:54:28.872+0100] inf session.cc:424 Listening to incoming peer connections on [fd0c:ac1e:2100::11]:51413 (session.cc:424)
+[2026-12-04T17:54:28.872+0100] inf tr-udp.cc:207 Bound UDP IPv4 address 0.0.0.0:51413 (tr-udp.cc:207)
+[2026-12-04T17:54:28.872+0100] inf tr-udp.cc:254 Bound UDP IPv6 address [fd0c:ac1e:2100::11]:51413 (tr-udp.cc:254)
+[2026-12-04T17:54:28.878+0100] inf rpc-server.cc:890 Added '127.0.0.1' to host whitelist (rpc-server.cc:890)
+[2026-12-04T17:54:28.878+0100] inf rpc-server.cc:890 Added '::1' to host whitelist (rpc-server.cc:890)
+[2026-12-04T17:54:28.878+0100] inf rpc-server.cc:1025 Serving RPC and Web requests on 0.0.0.0:9091/transmission/ (rpc-server.cc:1025)
+[2026-12-04T17:54:28.879+0100] inf rpc-server.cc:837 Listening for RPC and Web requests on '0.0.0.0:9091' (rpc-server.cc:837)
+[2026-12-04T17:54:28.879+0100] inf rpc-server.cc:1035 Password required (rpc-server.cc:1035)
+[2026-12-04T17:54:28.879+0100] inf rpc-server.cc:1042 Serving RPC and Web requests from '/usr/share/transmission/public_html' (rpc-server.cc:1042)
+[2026-12-04T17:54:28.879+0100] inf daemon.cc:865 Loading settings from '/data/transmission' (daemon.cc:865)
+[2026-12-04T17:54:28.881+0100] inf daemon.cc:908 Requiring authentication (daemon.cc:908)
+[2026-12-04T17:54:29.180+0100] inf blocklist.cc:416 Blocklist 'blocklist.bin' has 459407 entries (blocklist.cc:416)
+[2026-12-04T17:54:29.505+0100] inf session.cc:1587 Loaded 23 torrents (session.cc:1587)
+[2026-12-04T17:54:29.505+0100] inf ip-cache.cc:220 Cached IPv4 global address 86.86.167.107 (ip-cache.cc:220)
+[2026-12-04T17:54:29.505+0100] inf ip-cache.cc:220 Cached IPv6 global address 2a02:a459:1ac2:1:2fa8:c0c1:abb2:b024 (ip-cache.cc:220)
+[2026-12-04T17:54:29.536+0100] WRN tracker.opentrackr.org:1337 Couldn't look up 'tracker.opentrackr.org:1337' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:54:29.543+0100] WRN tracker.dler.org:6969 Couldn't look up 'tracker.dler.org:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:54:29.549+0100] WRN tracker.swateam.org.uk:2710 Couldn't look up 'tracker.swateam.org.uk:2710' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:54:29.564+0100] WRN tracker.tiny-vps.com:6969 Couldn't look up 'tracker.tiny-vps.com:6969' in IPv4: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:54:29.572+0100] WRN tracker.tiny-vps.com:6969 Couldn't look up 'tracker.tiny-vps.com:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:54:29.605+0100] WRN tracker.openbittorrent.com:6969 Couldn't look up 'tracker.openbittorrent.com:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:54:29.894+0100] WRN tracker.open-internet.nl:6969 Couldn't look up 'tracker.open-internet.nl:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:54:29.897+0100] WRN tracker.leechers-paradise.org:6969 Couldn't look up 'tracker.leechers-paradise.org:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:54:29.898+0100] WRN retracker.hotplug.ru:2710 Couldn't look up 'retracker.hotplug.ru:2710' in IPv4: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:54:29.900+0100] WRN tracker.birkenwald.de:6969 Couldn't look up 'tracker.birkenwald.de:6969' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:54:29.900+0100] WRN tracker.pirateparty.gr:6969 Couldn't look up 'tracker.pirateparty.gr:6969' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:54:29.907+0100] WRN tracker.birkenwald.de:6969 Couldn't look up 'tracker.birkenwald.de:6969' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:54:29.910+0100] WRN retracker.akado-ural.ru:80 Couldn't look up 'retracker.akado-ural.ru:80' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:54:29.910+0100] WRN bigfoot1942.sektori.org:6969 Couldn't look up 'bigfoot1942.sektori.org:6969' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:54:29.911+0100] WRN retracker.maxnet.ua:80 Couldn't look up 'retracker.maxnet.ua:80' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:54:29.912+0100] WRN retracker.maxnet.ua:80 Couldn't look up 'retracker.maxnet.ua:80' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:54:29.913+0100] WRN bigfoot1942.sektori.org:6969 Couldn't look up 'bigfoot1942.sektori.org:6969' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:54:30.390+0100] WRN 9.rarbg.me:2780 Couldn't look up '9.rarbg.me:2780' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:54:30.395+0100] WRN 9.rarbg.me:2780 Couldn't look up '9.rarbg.me:2780' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:54:30.395+0100] WRN opentracker.i2p.rocks:6969 Couldn't look up 'opentracker.i2p.rocks:6969' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:54:30.397+0100] WRN 47.ip-51-68-199.eu:6969 Couldn't look up '47.ip-51-68-199.eu:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:54:30.397+0100] WRN 9.rarbg.to:2710 Couldn't look up '9.rarbg.to:2710' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:54:30.397+0100] WRN bt.dy20188.com:80 Couldn't look up 'bt.dy20188.com:80' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:54:30.397+0100] WRN opentracker.i2p.rocks:6969 Couldn't look up 'opentracker.i2p.rocks:6969' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:54:30.878+0100] WRN vito-tracker.space:6969 Couldn't look up 'vito-tracker.space:6969' in IPv4: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:54:30.881+0100] WRN vito-tracker.duckdns.org:6969 Couldn't look up 'vito-tracker.duckdns.org:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:54:30.883+0100] WRN vito-tracker.space:6969 Couldn't look up 'vito-tracker.space:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:54:31.375+0100] WRN tracker.srv00.com:6969 Couldn't look up 'tracker.srv00.com:6969' in IPv6: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:54:31.376+0100] WRN tracker.srv00.com:6969 Couldn't look up 'tracker.srv00.com:6969' in IPv4: Name does not resolve (-2) (announcer-udp.cc:891)
+[2026-12-04T17:54:31.448+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at tracker.fastdownload.xyz:443 Announce error: Could not connect to tracker (Retrying in 315 seconds) (https://tracker.fastdownload.xyz:443) (announcer.cc:915)
+[2026-12-04T17:54:31.449+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at tracker.parrotsec.org:443 Announce error: Could not connect to tracker (Retrying in 313 seconds) (https://tracker.parrotsec.org:443) (announcer.cc:915)
+[2026-12-04T17:54:31.509+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at opentracker.xyz:443 Announce error: Could not connect to tracker (Retrying in 345 seconds) (https://opentracker.xyz:443) (announcer.cc:915)
+[2026-12-04T17:54:31.575+0100] WRN bt1.archive.org:6969 Couldn't look up 'bt1.archive.org:6969' in IPv6: Name has no usable address (-5) (announcer-udp.cc:891)
+[2026-12-04T17:54:31.575+0100] WRN bt1.archive.org:6969 Too many messages like this! I won't log this message anymore this session. (announcer-udp.cc:891)
+[2026-12-04T17:54:32.566+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at retracker.joxnet.ru:80 Announce error: Tracker HTTP response 500 (Internal Server Error) (Retrying in 321 seconds) (http://retracker.joxnet.ru:80) (announcer.cc:915)
+[2026-12-04T17:54:33.410+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at t.quic.ws:443 Announce error: Could not connect to tracker (Retrying in 20 seconds) (https://t.quic.ws:443) (announcer.cc:915)
+[2026-12-04T17:54:54.484+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at t.quic.ws:443 Announce error: Could not connect to tracker (Retrying in 1826 seconds) (https://t.quic.ws:443) (announcer.cc:915)
+[2026-12-04T17:54:59.366+0100] WRN top.guns.inside.the.raf.s01e02.1080p.web.h264-failed[eztv.re].mkv at p4p.arenabg.com:1337 Announce error: IPv4 connection failed (Retrying in 315 seconds) (udp://p4p.arenabg.com:1337) (announcer.cc:915)
+[2026-12-04T17:54:59.366+0100] WRN top.guns.inside.the.raf.s01e02.1080p.web.h264-failed[eztv.re].mkv at bt1.archive.org:6969 Announce error: IPv4 connection failed (Retrying in 358 seconds) (udp://bt1.archive.org:6969) (announcer.cc:915)
+[2026-12-04T17:54:59.366+0100] WRN top.guns.inside.the.raf.s01e02.1080p.web.h264-failed[eztv.re].mkv at exodus.desync.com:6969 Announce error: IPv4 connection failed (Retrying in 311 seconds) (udp://exodus.desync.com:6969) (announcer.cc:915)
+[2026-12-04T17:54:59.366+0100] WRN top.guns.inside.the.raf.s01e02.1080p.web.h264-failed[eztv.re].mkv at tracker.swateam.org.uk:2710 Announce error: IPv4 connection failed (Retrying in 336 seconds) (udp://tracker.swateam.org.uk:2710) (announcer.cc:915)
+[2026-12-04T17:54:59.366+0100] WRN top.guns.inside.the.raf.s01e02.1080p.web.h264-failed[eztv.re].mkv at tracker.ololosh.space:6969 Announce error: IPv6 connection failed (Retrying in 306 seconds) (udp://tracker.ololosh.space:6969) (announcer.cc:915)
+[2026-12-04T17:54:59.367+0100] WRN top.guns.inside.the.raf.s01e02.1080p.web.h264-failed[eztv.re].mkv at open.free-tracker.ga:6969 Announce error: IPv6 connection failed (Retrying in 352 seconds) (udp://open.free-tracker.ga:6969) (announcer.cc:915)
+[2026-12-04T17:55:01.376+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at retracker.akado-ural.ru:80 Announce error: IPv4 connection failed (Retrying in 313 seconds) (udp://retracker.akado-ural.ru:80) (announcer.cc:915)
+[2026-12-04T17:55:02.367+0100] WRN top.guns.inside.the.raf.s01e02.1080p.web.h264-failed[eztv.re].mkv at tracker.dump.cl:6969 Announce error: IPv6 connection failed (Retrying in 305 seconds) (udp://tracker.dump.cl:6969) (announcer.cc:915)
+[2026-12-04T17:55:02.367+0100] WRN top.guns.inside.the.raf.s01e02.1080p.web.h264-failed[eztv.re].mkv at ns-1.x-fins.com:6969 Announce error: IPv4 connection failed (Retrying in 326 seconds) (udp://ns-1.x-fins.com:6969) (announcer.cc:915)
+[2026-12-04T17:55:03.367+0100] WRN top.guns.inside.the.raf.s01e02.1080p.web.h264-failed[eztv.re].mkv at tracker.open-internet.nl:6969 Announce error: IPv4 connection failed (Retrying in 313 seconds) (udp://tracker.open-internet.nl:6969) (announcer.cc:915)
+[2026-12-04T17:55:03.367+0100] WRN top.guns.inside.the.raf.s01e02.1080p.web.h264-failed[eztv.re].mkv at denis.stalker.upeer.me:6969 Announce error: IPv4 connection failed (Retrying in 321 seconds) (udp://denis.stalker.upeer.me:6969) (announcer.cc:915)
+[2026-12-04T17:55:03.367+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at tracker.supertracker.net:1337 Announce error: IPv4 connection failed (Retrying in 305 seconds) (udp://tracker.supertracker.net:1337) (announcer.cc:915)
+[2026-12-04T17:55:05.370+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at carapax.net:6969 Announce error: IPv4 connection failed (Retrying in 332 seconds) (udp://carapax.net:6969) (announcer.cc:915)
+[2026-12-04T17:55:13.368+0100] WRN top.guns.inside.the.raf.s01e02.1080p.web.h264-failed[eztv.re].mkv at tracker.tiny-vps.com:6969 Announce error: Could not connect to tracker (Retrying in 309 seconds) (udp://tracker.tiny-vps.com:6969) (announcer.cc:915)
+[2026-12-04T17:55:13.368+0100] WRN top.guns.inside.the.raf.s01e02.1080p.web.h264-failed[eztv.re].mkv at tracker.openbittorrent.com:6969 Announce error: Could not connect to tracker (Retrying in 323 seconds) (udp://tracker.openbittorrent.com:6969) (announcer.cc:915)
+[2026-12-04T17:55:13.368+0100] WRN top.guns.inside.the.raf.s01e02.1080p.web.h264-failed[eztv.re].mkv at tracker.leechers-paradise.org:6969 Announce error: Could not connect to tracker (Retrying in 346 seconds) (udp://tracker.leechers-paradise.org:6969) (announcer.cc:915)
+[2026-12-04T17:55:13.368+0100] WRN top.guns.inside.the.raf.s01e02.1080p.web.h264-failed[eztv.re].mkv at tracker.pirateparty.gr:6969 Announce error: Could not connect to tracker (Retrying in 359 seconds) (udp://tracker.pirateparty.gr:6969) (announcer.cc:915)
+[2026-12-04T17:55:13.368+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at tracker.birkenwald.de:6969 Announce error: Could not connect to tracker (Retrying in 314 seconds) (udp://tracker.birkenwald.de:6969) (announcer.cc:915)
+[2026-12-04T17:55:13.368+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at bigfoot1942.sektori.org:6969 Announce error: Could not connect to tracker (Retrying in 342 seconds) (udp://bigfoot1942.sektori.org:6969) (announcer.cc:915)
+[2026-12-04T17:55:13.368+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at retracker.maxnet.ua:80 Announce error: Could not connect to tracker (Retrying in 300 seconds) (udp://retracker.maxnet.ua:80) (announcer.cc:915)
+[2026-12-04T17:55:15.154+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at gwp2-v19.rinet.ru:80 Announce error: Could not connect to tracker (Retrying in 913 seconds) (http://gwp2-v19.rinet.ru:80) (announcer.cc:915)
+[2026-12-04T17:55:15.368+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at bt.dy20188.com:80 Announce error: Could not connect to tracker (Retrying in 352 seconds) (udp://bt.dy20188.com:80) (announcer.cc:915)
+[2026-12-04T17:55:16.447+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at tracker.files.fm:6969 Announce error: Could not connect to tracker (Retrying in 947 seconds) (http://tracker.files.fm:6969) (announcer.cc:915)
+[2026-12-04T17:59:44.549+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at tracker.parrotsec.org:443 Announce error: Could not connect to tracker (Retrying in 1855 seconds) (https://tracker.parrotsec.org:443) (announcer.cc:915)
+[2026-12-04T17:59:44.549+0100] WRN 36df81d39985ecf8f17a7f2abf01e7047679a42b at tracker.parrotsec.org:443 Too many messages like this! I won't log this message anymore this session. (announcer.cc:915)

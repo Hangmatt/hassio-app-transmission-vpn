@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "initialization": "module",
+  "canvases": [
+    {
+      "id": "transmission-app-map",
+      "displayName": "Transmission App Map",
+      "description": "Maps the add-on's declared dependencies, configuration variables, and repository file locations.",
+      "actions": [
+        {
+          "name": "refresh_map",
+          "description": "Rebuilds the add-on map from the current workspace files.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {},
+            "additionalProperties": false
+          }
+        }
+      ]
+    }
+  ]
+}
