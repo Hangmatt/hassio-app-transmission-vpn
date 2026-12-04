@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Transmission App Map</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src="/client.js"></script>
+</head>
+<body>
+    <header>
+        <div>
+            <p class="eyebrow">Repository overview</p>
+            <h1>Transmission App Map</h1>
+            <p>Dependencies, configuration variables, and where the add-on's behavior lives.</p>
+        </div>
+        <button id="refresh" type="button">Refresh map</button>
+    </header>
+    <p id="status" role="status" aria-live="polite">Loading repository map…</p>
+    <main id="content" aria-busy="true"></main>
+    <footer>
+        Generated from checked-in repository files. Configuration values and credentials are not displayed.
+    </footer>
+</body>
+</html>

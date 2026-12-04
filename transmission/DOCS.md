@@ -13,6 +13,12 @@ The add-on gives Transmission two web-interface entry points:
 
 Port `9091` is for the web interface only. It is not the port that torrent peers use to connect to Transmission.
 
+## Network behavior
+
+The add-on disables IPv6 inside its own network namespace before starting its services. This applies to Transmission, OpenVPN, nginx, and helper processes; it does not change networking for the Home Assistant host or other add-ons. If IPv6 cannot be disabled, startup fails instead of silently allowing IPv6 traffic.
+
+Use an IPv4-capable OpenVPN profile and server. IPv6-only endpoints or routes in a VPN profile are not supported.
+
 ## Install the add-on
 
 1. In Home Assistant, open **Settings → Add-ons → Add-on store**.

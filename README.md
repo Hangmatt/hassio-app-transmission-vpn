@@ -15,6 +15,7 @@ The add-on provides:
 - Optional Proton VPN OpenVPN support.
 - Optional automatic Proton VPN NAT-PMP port forwarding.
 - A kill switch that stops Transmission when the VPN connection disappears.
+- IPv4-only networking within the add-on; the Home Assistant host is unaffected.
 
 ## Quick start
 
@@ -35,6 +36,7 @@ For VPN setup, folder locations, configuration options, and troubleshooting, rea
 
 ## Important network facts
 
+- IPv6 is disabled inside the add-on's network namespace. Use an IPv4-capable OpenVPN profile; this does not change networking for Home Assistant or other add-ons.
 - Home Assistant ingress is the easiest and safest way to open the web interface.
 - Port `9091` is the **web interface**, not the torrent peer port.
 - Local access is mapped to TCP port `9091` by default: `http://HOME_ASSISTANT_HOST:9091/transmission/web/`.

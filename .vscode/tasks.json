@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Validate Transmission add-on",
+			"type": "shell",
+			"command": "bash",
+			"args": [
+				"-c",
+				"set -e; jq empty transmission/config.json; bash -n transmission/rootfs/etc/cont-init.d/*.sh transmission/rootfs/etc/openvpn/*.sh transmission/rootfs/etc/services.d/*/run transmission/rootfs/etc/healthcheck.sh; git diff --check; if command -v docker >/dev/null 2>&1; then docker build --tag transmission-addon:dev transmission/; else echo 'Skipping Docker image build: Docker is not installed'; fi"
+			]
+		}
+	]
+}
